@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جيش المافيا الروسية | الإبلاغ الجماعي</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- خلفية عسكرية -->
+    <div class="army-bg">
+        <div class="camouflage-pattern"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <div class="container">
+        <!-- شعار جيش المافيا الروسية -->
+        <div class="header">
+            <div class="army-logo">
+                <div class="star-logo">
+                    <i class="fas fa-shield-halos army-icon"></i>
+                </div>
+                <h1 class="army-title">جيش المافيا الروسية</h1>
+                <div class="russian-text">Русская Мафия Армия</div>
+            </div>
+        </div>
+
+        <!-- منطقة التطوير -->
+        <div class="development-section">
+            <div class="dev-badge">
+                <i class="fas fa-code"></i>
+                <span>تطوير</span>
+            </div>
+            <div class="dev-name">
+                <i class="fas fa-user-ninja"></i>
+                <h2>م / القائد موسى</h2>
+            </div>
+            <div class="dev-signature">
+                <span class="signature-line"></span>
+                <i class="fas fa-skull military-skull"></i>
+                <span class="signature-line"></span>
+            </div>
+        </div>
+
+        <!-- معلومات التواصل -->
+        <div class="contact-info">
+            <div class="info-header">
+                <i class="fas fa-bolt"></i>
+                <h3>قنوات الاتصال</h3>
+                <i class="fas fa-bolt"></i>
+            </div>
+            
+            <div class="telegram-card">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="telegram-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <div class="telegram-details">
+                        <span class="label">القائد المباشر</span>
+                        <a href="https://t.me/IM_6_C" class="telegram-link" target="_blank">
+                            @IM_6_C <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <div class="copy-button" onclick="copyToClipboard('@IM_6_C')">
+                        <i class="fas fa-copy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- صندوق الأوامر -->
+        <div class="command-box">
+            <div class="command-header">
+                <i class="fas fa-terminal"></i>
+                <span>أوامر الإبلاغ</span>
+                <i class="fas fa-terminal"></i>
+            </div>
+            <div class="command-list">
+                <div class="command-item">
+                    <span class="command">/report [رابط القناة]</span>
+                    <span class="command-desc">إبلاغ فوري</span>
+                </div>
+                <div class="command-item">
+                    <span class="command">/mass_report [عدد] [رابط]</span>
+                    <span class="command-desc">إبلاغ جماعي</span>
+                </div>
+                <div class="command-item">
+                    <span class="command">/status</span>
+                    <span class="command-desc">حالة الإبلاغات</span>
+                </div>
+                <div class="command-item">
+                    <span class="command">/stats</span>
+                    <span class="command-desc">إحصائيات الفريق</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- إحصائيات سريعة -->
+        <div class="stats-panel">
+            <div class="stat-item">
+                <i class="fas fa-flag"></i>
+                <span class="stat-number">15,234+</span>
+                <span class="stat-label">إبلاغ ناجح</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-ban"></i>
+                <span class="stat-number">843</span>
+                <span class="stat-label">قناة محظورة</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <span class="stat-number">1,247</span>
+                <span class="stat-label">عضو نشط</span>
+            </div>
+        </div>
+
+        <!-- إخلاء مسؤولية -->
+        <div class="disclaimer">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p>هذه الأداة مخصصة للإبلاغ عن المحتوى المخالف فقط. نرجو الالتزام بالقوانين وشروط الاستخدام.</p>
+        </div>
+
+        <!-- الفوتر -->
+        <footer class="army-footer">
+            <div class="footer-pattern"></div>
+            <p>© 2026 جيش المافيا الروسية - جميع الحقوق محفوظة</p>
+            <p class="powered-by">مدعوم بتقنيات الذكاء الاصطناعي المتطور</p>
+        </footer>
+    </div>
+
+    <!-- كود النسخ -->
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('تم نسخ اسم المستخدم: ' + text);
+            }).catch(err => {
+                console.error('فشل النسخ:', err);
+            });
+        }
+    </script>
+</body>
+</html>
